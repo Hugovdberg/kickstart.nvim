@@ -1,8 +1,7 @@
 return {
   'ThePrimeagen/refactoring.nvim',
   dependencies = {
-    'nvim-lua/plenary.nvim',
-    'nvim-treesitter/nvim-treesitter',
+    'lewis9661/async.nvim',
   },
   config = function()
     require('refactoring').setup()
